@@ -19,9 +19,8 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
 .header{max-width:820px;margin:0 auto;padding:64px 48px 44px}
 .eyebrow{font-size:12px;color:var(--mid);margin-bottom:18px}
 h1{font-family:'Playfair Display',serif;font-size:clamp(28px,4.5vw,46px);line-height:1.1;font-weight:700;margin-bottom:22px}
-.meta{font-size:13px;color:var(--mid);line-height:1}
-.meta-row{display:block;margin-bottom:10px}
-.meta-row strong{color:var(--ink);font-weight:500}
+.meta{font-size:13px;color:var(--mid);display:grid;grid-template-columns:100px 1fr;row-gap:8px;align-items:baseline;}
+.meta strong{color:var(--ink);font-weight:500;}
 
 nav{position:sticky;top:0;z-index:50;background:rgba(248,245,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 .nav-inner{max-width:820px;margin:0 auto;padding:0 48px;display:flex}
@@ -86,14 +85,14 @@ footer strong{color:var(--ink);font-weight:500}
 </head>
 <body>
 
-<header class="header">
-  <p class="eyebrow">Anna Kim &nbsp;·&nbsp; April 2026</p>
-  <h1>eBay Live, Buyer POV and Feedback</h1>
-  <div class="meta">
-    <span class="meta-row"><strong>Buyer Type</strong> &nbsp; Fashion-conscious millennial / gen-Z, first-time eBay Live session</span>
-    <span class="meta-row"><strong>Platform</strong> &nbsp; Mobile</span>
-  </div>
-</header>
+  <header class="header">
+    <p class="eyebrow">Anna Kim &nbsp;·&nbsp; April 2026</p>
+    <h1>eBay Live, Buyer POV and Feedback</h1>
+    <div class="meta">
+      <strong>Buyer Type</strong><span>Fashion-conscious millennial / gen-Z, first-time eBay Live session</span>
+      <strong>Platform</strong><span>Mobile</span>
+    </div>
+  </header>
 
 <nav>
   <div class="nav-inner">
